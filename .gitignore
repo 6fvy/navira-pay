@@ -1,0 +1,22 @@
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Host-specific payment/balance integration (may contain private business logic)
+app/payment_adapter.php
+secrets/
+*.secret
+*.pem
+*.key
+
+# Runtime and local files
+*.log
+*.log.*
+.DS_Store
+Thumbs.db
+/vendor/
+.phpunit.cache/
+.phpunit.result.cache
+/.idea/
+/.vscode/
